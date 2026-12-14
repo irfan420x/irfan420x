@@ -58,6 +58,12 @@ A set of everyday phone apps I built from scratch in Kotlin + Jetpack Compose, a
 
 <img src="https://raw.githubusercontent.com/irfan420x/irfan420x/main/assets/divider.svg" width="100%"/>
 
+## 🔭 Currently exploring
+
+- AI agents that run locally and respect the owner's permission
+- Android app design with Jetpack Compose
+- Small, fast tools in Go
+
 ## 🌱 How I like to work
 
 - **Build it, then test it like a real user** — writing code is not proof it works.
