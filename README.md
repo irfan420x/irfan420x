@@ -25,17 +25,11 @@ Most of what I make starts as a simple question: *"could I build that myself?"* 
 ### [Orion](https://github.com/irfan420x/orion-agent) — my main project
 A personal AI agent written in Go that runs on my own laptop and can actually *do* things: run tools, browse, remember, and help with real tasks over Telegram. Local-first, model-agnostic, with an approval gate before anything sensitive. This is the project I spend most of my time on.
 
-### NOVA — a family of Android apps
-A set of everyday phone apps I built from scratch in Kotlin + Jetpack Compose, all sharing one dark "Nebula" design:
-
-- **[NOVA Files](https://github.com/irfan420x/NOVA-Files)** — file manager with an encrypted vault
-- **[NOVA Browser](https://github.com/irfan420x/NOVA-Browser)** — fast, private browser with extensions
-- **[NOVA Dialer](https://github.com/irfan420x/NOVA-Dialer)** — phone dialer with dual-SIM support
-- **[NOVA Contacts](https://github.com/irfan420x/NOVA-Contacts)** — contacts manager
-- **[NOVA Gallery](https://github.com/irfan420x/NOVA-Gallery)** — photo & video gallery
+### NOVA — a family of Android apps (in development)
+Everyday phone apps built from scratch in Kotlin + Jetpack Compose with one dark "Nebula" design: file manager, browser, dialer, contacts and gallery. Still being polished — they'll go public when they're stable.
 
 ### Tools & experiments
-- **[NOVA Downloader](https://github.com/irfan420x/nova-downloader)** — lightweight desktop downloader (Go), with a [mobile version](https://github.com/irfan420x/nova-downloader-flutter) in Flutter and its own [resolve API](https://github.com/irfan420x/nova-downloader-api)
+- **NOVA Downloader** — lightweight downloader for desktop (Go) and mobile (Flutter), in development, with its own [resolve API](https://github.com/irfan420x/nova-downloader-api)
 - **[Irfan-Bot-WA](https://github.com/irfan420x/Irfan-Bot-WA)** — a WhatsApp bot built on Baileys
 
 <img src="https://raw.githubusercontent.com/irfan420x/irfan420x/main/assets/divider.svg" width="100%"/>
