@@ -7,11 +7,11 @@
 <clipPath id="barc"><rect x="24" y="92" width="852" height="16" rx="8"/></clipPath>
 <g clip-path="url(#barc)">
 <rect x="24" y="92" width="852" height="16" fill="#161022"/>
-<rect x="24.0" y="92" width="807.3" height="16" fill="#a855f7"/>
-<rect x="831.3" y="92" width="38.7" height="16" fill="#22d3ee"/>
-<rect x="870.0" y="92" width="3.3" height="16" fill="#4ade80"/>
-<rect x="873.3" y="92" width="1.5" height="16" fill="#f43f5e"/>
-<rect x="874.8" y="92" width="1.0" height="16" fill="#818cf8"/>
+<rect x="24.0" y="92" width="806.2" height="16" fill="#a855f7"/>
+<rect x="830.2" y="92" width="36.6" height="16" fill="#22d3ee"/>
+<rect x="866.8" y="92" width="3.6" height="16" fill="#4ade80"/>
+<rect x="870.4" y="92" width="3.2" height="16" fill="#f43f5e"/>
+<rect x="873.7" y="92" width="2.1" height="16" fill="#818cf8"/>
 <rect x="875.8" y="92" width="0.2" height="16" fill="#facc15"/>
 <rect x="876.0" y="92" width="0.0" height="16" fill="#2dd4bf"/>
 </g>
@@ -20,11 +20,11 @@
 <text x="60.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 95%</text>
 <circle cx="242.0" cy="144" r="5" fill="#22d3ee"/>
 <text x="255.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">JavaScript</text>
-<text x="345.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 5%</text>
+<text x="345.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 4%</text>
 <circle cx="455.0" cy="144" r="5" fill="#4ade80"/>
-<text x="468.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Python</text>
-<text x="522.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
+<text x="468.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Makefile</text>
+<text x="540.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
 <circle cx="668.0" cy="144" r="5" fill="#f43f5e"/>
-<text x="681.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Shell</text>
-<text x="726.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
+<text x="681.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Python</text>
+<text x="735.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
 </svg>
