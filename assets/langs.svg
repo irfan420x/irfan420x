@@ -7,8 +7,8 @@
 <clipPath id="barc"><rect x="24" y="92" width="852" height="16" rx="8"/></clipPath>
 <g clip-path="url(#barc)">
 <rect x="24" y="92" width="852" height="16" fill="#161022"/>
-<rect x="24.0" y="92" width="808.0" height="16" fill="#a855f7"/>
-<rect x="832.0" y="92" width="35.2" height="16" fill="#22d3ee"/>
+<rect x="24.0" y="92" width="808.1" height="16" fill="#a855f7"/>
+<rect x="832.1" y="92" width="35.1" height="16" fill="#22d3ee"/>
 <rect x="867.2" y="92" width="3.5" height="16" fill="#4ade80"/>
 <rect x="870.7" y="92" width="3.1" height="16" fill="#f43f5e"/>
 <rect x="873.8" y="92" width="2.1" height="16" fill="#818cf8"/>
