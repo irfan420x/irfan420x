@@ -7,24 +7,25 @@
 <clipPath id="barc"><rect x="24" y="92" width="852" height="16" rx="8"/></clipPath>
 <g clip-path="url(#barc)">
 <rect x="24" y="92" width="852" height="16" fill="#161022"/>
-<rect x="24.0" y="92" width="808.3" height="16" fill="#a855f7"/>
-<rect x="832.3" y="92" width="34.9" height="16" fill="#22d3ee"/>
-<rect x="867.3" y="92" width="3.5" height="16" fill="#4ade80"/>
-<rect x="870.7" y="92" width="3.1" height="16" fill="#f43f5e"/>
-<rect x="873.8" y="92" width="2.0" height="16" fill="#818cf8"/>
-<rect x="875.8" y="92" width="0.1" height="16" fill="#facc15"/>
-<rect x="876.0" y="92" width="0.0" height="16" fill="#2dd4bf"/>
+<rect x="24.0" y="92" width="797.0" height="16" fill="#a855f7"/>
+<rect x="821.0" y="92" width="34.4" height="16" fill="#22d3ee"/>
+<rect x="855.4" y="92" width="14.1" height="16" fill="#4ade80"/>
+<rect x="869.5" y="92" width="3.4" height="16" fill="#f43f5e"/>
+<rect x="872.9" y="92" width="2.1" height="16" fill="#818cf8"/>
+<rect x="875.0" y="92" width="0.5" height="16" fill="#facc15"/>
+<rect x="875.5" y="92" width="0.4" height="16" fill="#2dd4bf"/>
+<rect x="875.9" y="92" width="0.1" height="16" fill="#fb923c"/>
 </g>
 <circle cx="29.0" cy="144" r="5" fill="#a855f7"/>
 <text x="42.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Go</text>
-<text x="60.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 95%</text>
+<text x="60.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 94%</text>
 <circle cx="242.0" cy="144" r="5" fill="#22d3ee"/>
 <text x="255.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">JavaScript</text>
 <text x="345.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 4%</text>
 <circle cx="455.0" cy="144" r="5" fill="#4ade80"/>
-<text x="468.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Makefile</text>
-<text x="540.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
+<text x="468.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Python</text>
+<text x="522.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 2%</text>
 <circle cx="668.0" cy="144" r="5" fill="#f43f5e"/>
-<text x="681.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Python</text>
-<text x="735.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
+<text x="681.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#e6e6f0">Makefile</text>
+<text x="753.0" y="149" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#5c6378"> 0%</text>
 </svg>
